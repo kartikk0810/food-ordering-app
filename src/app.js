@@ -5,7 +5,6 @@ import Body from "./components/Body";
 
 
 
-
 // not using keys (not acceptable)<<<<<<<< index as a key <<<<<<<<<<  unique id keys (best practice)
 
 const AppLayout = () => {

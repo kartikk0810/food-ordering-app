@@ -30,3 +30,6 @@
 
    export const component;
    import {component} from "path";
+
+#React Hooks
+(Normal Utility Functions)

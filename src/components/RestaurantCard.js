@@ -7,7 +7,7 @@ const RestaurantCard = (props) => {
     <div className="restaurant-card">
       <img
         className="restaurant-logo"
-        src={ CDN_URL  + resData.info.cloudinaryImageId}
+      src={ CDN_URL  + resData.info.cloudinaryImageId}
         alt={resData.info.name}
       />
       <h3>{resData.info.name}</h3>
@@ -15,7 +15,8 @@ const RestaurantCard = (props) => {
       <h4>{resData.info.avgRating}</h4>
       <h4>{resData.info.deliveryTime}</h4>
       <h4>{resData.info.costForTwo}</h4>
-      <h4>{resData.info.sla.deliveryTime} mins</h4>
+      {/* <h4>{resData.info.sla.deliveryTime} mins</h4> */}
+      {/* <h4>{resData.info.locality}</h4> */}
     </div>
   );
 };
