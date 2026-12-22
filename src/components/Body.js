@@ -1,10 +1,20 @@
 import RestaurantCard from "./RestaurantCard";
-import { useState } from "react";
-import resData from "../utils/mockData";
+import { useState, useEffect } from "react";
 
 const Body = () => {
-  const [listOfRestaurants , setListOfRestaurants] = useState(resData);
+  const [listOfRestaurants, setListOfRestaurants] = useState([]);
+  useEffect(() => {
+    fetchData();
+  }, []);
 
+const fetchData = async() =>{
+  const Data = await fetch ("https://www.swiggy.com/dapi/restaurants/list/v5?lat=28.4421257&lng=77.0652025&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING");
+
+  const json = await Data.json();
+  console.log(json);
+  setListOfRestaurants(json.data.cards[4].card.card.gridElements.infoWithStyle.restaurants);
+  
+};
   return (
     <div className="body">
       <div className="filter">
